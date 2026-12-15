@@ -32,7 +32,10 @@ export function Footer({ latestVerified }: { latestVerified?: string }) {
               <ul className="mt-1 space-y-1 text-xs">
                 {group.links.map((link) => (
                   <li key={`${group.title}-${link.href}`}>
-                    <Link href={link.href} className="inline-flex min-h-6 items-center text-text-muted hover:text-text">
+                    <Link
+                      href={link.href}
+                      className="inline-flex min-h-6 items-center text-text-muted hover:text-text"
+                    >
                       {link.label}
                     </Link>
                   </li>
